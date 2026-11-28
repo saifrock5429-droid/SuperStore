@@ -2,7 +2,7 @@ import React from 'react';
 
 const CategoryButtons = ({ activeCategory, setActiveCategory }) => {
   // const cats = ["Ladies Watch", "Mens Watch", "Ladies Sunglasses", "Mens Sunglasses", "Belts & Wallets", "All Bags", "Shoes", "All Categories"];
-const cats = [ "Ladies Sunglasses", "Mens Sunglasses", "All Categories"];
+const cats = [ "Ladies Sunglasses", "Mens Sunglasses", "All Categories","Frames"];
   return (
     <div className="max-w-[95%] md:max-w-[80%] mx-auto my-8">
       <div className="grid grid-cols-2 md:flex md:flex-wrap justify-center gap-3 md:gap-4">
